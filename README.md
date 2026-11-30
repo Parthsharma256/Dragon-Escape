@@ -2,7 +2,7 @@
 Hi there runner!!
 This game is about a dragon trying to eat a ball , so the ball tries to escape into a cave ... but guess what? it was the dragon's nest and the cave is falling tooo!!!
 This is actually my first game that i ever built (by myself, worked on few games with friends tho) and I built it on my mobile phone using acode (dont have a laptop T_T) ,WHILE learning javascript, so if you have any suggestions or find any bug please let me know!
-**Play on :**
+**Play on :** https://parthsharma256.itch.io/dragonescape
 
 ## How to play
 The game is split into 2 phases
